@@ -1,1 +1,40 @@
 @import url(./reset.css);
+
+.header-title{
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    background-color: #1ed760;
+    justify-content: center;
+    color: white;
+}
+
+
+.table-musicas{
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.table-musicas__title{
+    background-color: #1ed760;
+    font-size: 1.4rem;
+    padding: 12px;
+}
+
+
+.table-musicas__cabecalho{
+    font-weight: bold;
+    background-color: #000;
+    color:#1ed760
+}
+
+.table-musicas th,
+.table-musicas td{
+    border: 1px solid #000;
+    padding: 20px;
+    vertical-align: middle;
+    text-align: center;
+    overflow-wrap:anywhere
+}
+
