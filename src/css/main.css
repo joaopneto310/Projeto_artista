@@ -98,3 +98,109 @@
     color: #ffffff;
     background: transparent;
 }
+
+
+
+/* Segunda tabela */
+.header--title2{
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+    background-color: #1ed760;
+    justify-content: center;
+    color: white;
+}
+
+.table-musicas2{
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    background-color: #121212;
+    
+   
+}
+
+
+.table-musicas__title2{
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: #000000;
+    font-size: 1.0rem;
+    padding: 12px;
+    color: white;
+
+    
+}
+
+.table-musicas__cabecalho2{
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-weight: bold;
+    background-color: #121212;
+    color:#1ed760;
+    border-bottom: 10px solid #141414;
+}
+
+
+.table-musicas2 th,
+.table-musicas2 td{
+    
+    padding: 20px;
+    vertical-align: middle;
+    text-align: center;
+    overflow-wrap:anywhere
+}
+
+
+.table-musicas2 td img {
+    width: 100%;
+    max-width: 220px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border-radius: 6px;
+}
+
+
+.table-musicas2 td:nth-child(1) h2 {
+    font-size: 1.1rem;
+    margin-top: 10px;
+   
+}
+
+
+.text__data2{
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 1.2rem; 
+    font-weight: 700;
+    color: #ffffff;
+}
+
+
+.table-musicas2 td img.table-musicas__cantor-img2 {
+    width: 200px;
+    border-radius: 50%;
+    display: block;
+    border: 2px solid ;
+}
+
+
+.title_album2{
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-top: 10px;
+    color: #ffffff;
+    
+}
+
+
+.table-musicas__nome-item2{
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-top: 10px;
+    color: #ffffff;
+    background: transparent;
+}
